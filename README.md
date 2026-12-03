@@ -84,4 +84,4 @@
   <img src="assets/light/footer.svg" width="100%" alt="Online — currently building in Daejeon, KR">
 </picture>
 
-<!-- SVG는 scripts/build.py 로 다시 만들 수 있어요. 기여 기록은 scripts/fetch_contributions.py 로 갱신해요. -->
+<!-- SVG는 scripts/build.py 로 다시 만들 수 있어요. 기여 기록은 .github/workflows/telemetry.yml 이 매일 갱신해요. -->
