@@ -57,8 +57,8 @@
   <img src="assets/light/s04.svg" width="100%" alt="04 — Telemetry">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=2dion&bg_color=0d1117&color=9A9AA3&line=8F85FF&point=EDEDEF&area=true&area_color=8F85FF&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY&title_color=EDEDEF">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=2dion&bg_color=ffffff&color=6E6E73&line=5B4BFF&point=0B0B0C&area=true&area_color=5B4BFF&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY&title_color=0B0B0C" width="100%" alt="GitHub contribution activity">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg">
+  <img src="assets/light/telemetry.svg" width="100%" alt="최근 1년 GitHub 기여 기록 — 매일 자동 갱신">
 </picture>
 
 <picture>
@@ -84,4 +84,4 @@
   <img src="assets/light/footer.svg" width="100%" alt="Online — currently building in Daejeon, KR">
 </picture>
 
-<!-- SVG는 scripts/build.py 로 다시 만들 수 있어요. -->
+<!-- SVG는 scripts/build.py 로 다시 만들 수 있어요. 기여 기록은 scripts/fetch_contributions.py 로 갱신해요. -->

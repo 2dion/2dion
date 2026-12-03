@@ -156,17 +156,18 @@ class SVG:
             chars = {ch for ch in chars if ord(ch) in _cmap[k]}
             if not chars:
                 continue
-            f = TTFont(str(FONTS[k]))
+            f = TTFont(str(FONTS[k]), recalcTimestamp=False)
             opt = Options()
             opt.flavor = "woff2"
             opt.layout_features = ["kern", "liga", "calt"]
             opt.name_IDs = []
             opt.notdef_outline = False
             ss = Subsetter(opt)
-            ss.populate(unicodes=[ord(ch) for ch in chars])
+            ss.populate(unicodes=sorted(ord(ch) for ch in chars))
             ss.subset(f)
             buf = io.BytesIO()
             f.flavor = "woff2"
+            f.recalcTimestamp = False
             f.save(buf)
             b64 = base64.b64encode(buf.getvalue()).decode()
             out.append(f"@font-face{{font-family:{k};src:url(data:font/woff2;base64,{b64}) format('woff2')}}")
@@ -508,6 +509,85 @@ def footer(theme):
     return s
 
 
+def telemetry(theme):
+    import datetime as dt
+    import json
+
+    days = json.loads((ROOT / "data" / "contributions.json").read_text())
+    W, H = 1000, 318
+    s = SVG(W, H, "Contribution telemetry — last 12 months", theme)
+    first = dt.date.fromisoformat(days[0][0])
+    last = dt.date.fromisoformat(days[-1][0])
+    total = sum(d[1] for d in days)
+    active = sum(1 for d in days if d[1] > 0)
+    best = max(days, key=lambda d: d[1])
+    longest = cur = 0
+    for d in days:
+        cur = cur + 1 if d[1] > 0 else 0
+        longest = max(longest, cur)
+    streak = 0
+    for d in reversed(days):
+        if d[1] > 0:
+            streak += 1
+        elif d[0] != days[-1][0]:
+            break
+
+    s.text(40, 18, "/ CONTRIBUTION TELEMETRY — LAST 12 MONTHS", "m", 11, "muted", ls=1, cls="fade")
+    s.text(960, 18, f"SYNCED {last.strftime('%Y.%m.%d')} · DAILY", "m", 11, "muted", anchor="end", ls=1, cls="fade")
+    s.hline(40, 960, 30, "rule", delay=0)
+    s.text(36, 112, f"{total:,}", "g", 92, "ink", ls=-4, cls="rise", delay=0.1)
+    tw = width(f"{total:,}", "g", 92, -4)
+    s.text(36 + tw + 12, 76, "contributions", "m", 13, "ink", ls=0.5, cls="fade", delay=0.3)
+    s.text(36 + tw + 12, 96, "in the last year", "m", 13, "muted", ls=0.5, cls="fade", delay=0.35)
+
+    bd = dt.date.fromisoformat(best[0]).strftime("%Y.%m.%d")
+    items = [("ACTIVE DAYS", str(active)), ("BEST DAY", f"{best[1]} · {bd}"),
+             ("LONGEST STREAK", f"{longest}d"), ("CURRENT", f"{streak}d")]
+    x, y = 960, 92
+    for i, (k, v) in reversed(list(enumerate(items))):
+        g0 = len(s.els)
+        pw = s.pill(x, y - 15, v, 12, h=22, anchor_end=True, col="accent" if k == "CURRENT" else "ink")
+        x -= pw + 8
+        s.text(x, y + 1, k + ":", "m", 11, "muted", anchor="end", ls=0.5)
+        x -= width(k + ":", "m", 11, 0.5) + 18
+        chunk = s.els[g0:]; del s.els[g0:]
+        s.raw(f'<g class="fade" style="animation-delay:{0.3 + i*0.1:.2f}s">{"".join(chunk)}</g>')
+        if i == 2:
+            x, y = 960, 62
+    gx, gy = 40, 142
+    cols = (last - first).days // 7 + 1
+    pitch = (920 - 12) / (cols - 1)
+    size = {1: 6, 2: 8.5, 3: 10.5, 4: 12}
+    month_seen = set()
+    for d in days:
+        date = dt.date.fromisoformat(d[0])
+        c = (date - first).days // 7
+        r = (date.weekday() + 1) % 7
+        cx, cy = gx + 6 + c * pitch, gy + 6 + r * pitch
+        delay = 0.2 + c * 0.018
+        if d[2] == 0:
+            s.raw(f'<circle class="fade" style="animation-delay:{delay:.2f}s" cx="{cx:.1f}" cy="{cy:.1f}" r="1.4" fill="{s.c("faint")}"/>')
+        else:
+            z = size[d[2]]
+            col = "accent" if d[2] == 4 else "ink"
+            s.raw(f'<rect class="fade" style="animation-delay:{delay:.2f}s" x="{cx - z/2:.1f}" y="{cy - z/2:.1f}" width="{z}" height="{z}" fill="{s.c(col)}"/>')
+        if date.day <= 7 and r == 0 and (date.year, date.month) not in month_seen and c > 0:
+            month_seen.add((date.year, date.month))
+            lab = date.strftime("%b").upper() if date.month != 1 else date.strftime("%Y")
+            s.text(cx - 4, gy + 7 * pitch + 18, lab, "m", 10, "muted", ls=1, cls="fade", delay=delay)
+    s.text(40, 310, "LESS", "m", 10, "muted", ls=1)
+    lx = 80
+    s.raw(f'<circle cx="{lx}" cy="306.5" r="1.4" fill="{s.c("faint")}"/>')
+    lx += 14
+    for lv in (1, 2, 3, 4):
+        z = size[lv]
+        s.raw(f'<rect x="{lx - z/2:.1f}" y="{306.5 - z/2:.1f}" width="{z}" height="{z}" fill="{s.c("accent" if lv == 4 else "ink")}"/>')
+        lx += 18
+    s.text(lx, 310, "MORE", "m", 10, "muted", ls=1)
+    s.text(960, 310, "github.com/2dion", "m", 10, "muted", anchor="end", ls=1)
+    return s
+
+
 SECTIONS = [
     ("01", "Whoami", "~/01-whoami"),
     ("02", "Featured", "~/02-featured"),
@@ -525,7 +605,7 @@ def main():
         files = {
             "hero": hero(theme), "stats": stats(theme), "whoami": whoami(theme),
             "featured": featured(theme), "system": system(theme), "stack": stack(theme),
-            "route": route(theme), "footer": footer(theme),
+            "route": route(theme), "footer": footer(theme), "telemetry": telemetry(theme),
         }
         for num, title, path in SECTIONS:
             files[f"s{num}"] = section(theme, num, title, path)
