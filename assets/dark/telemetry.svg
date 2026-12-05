@@ -28,12 +28,12 @@
 }
 </style>
 <text class="m fade" x="40.0" y="18.0" font-size="11" fill="var(--muted)" letter-spacing="1">/ CONTRIBUTION TELEMETRY — LAST 12 MONTHS</text>
-<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.04 · DAILY</text>
+<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.05 · DAILY</text>
 <line class="draw" style="--len:920;animation-delay:0s" x1="40" y1="30" x2="960" y2="30" stroke="var(--rule)" stroke-width="1"/>
 <text class="g rise" x="36.0" y="112.0" font-size="92" fill="var(--ink)" letter-spacing="-4" style="animation-delay:0.1s">322</text>
 <text class="m fade" x="196.5" y="76.0" font-size="13" fill="var(--ink)" letter-spacing="0.5" style="animation-delay:0.3s">contributions</text>
 <text class="m fade" x="196.5" y="96.0" font-size="13" fill="var(--muted)" letter-spacing="0.5" style="animation-delay:0.35s">in the last year</text>
-<g class="fade" style="animation-delay:0.60s"><rect x="928.6" y="77" width="31.4" height="22" fill="none" stroke="var(--accent)" stroke-width="1"/><text class="m " x="936.6" y="92.3" font-size="12" fill="var(--accent)" letter-spacing="0.5">1d</text><text class="m " x="920.6" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">CURRENT:</text></g>
+<g class="fade" style="animation-delay:0.60s"><rect x="928.6" y="77" width="31.4" height="22" fill="none" stroke="var(--accent)" stroke-width="1"/><text class="m " x="936.6" y="92.3" font-size="12" fill="var(--accent)" letter-spacing="0.5">0d</text><text class="m " x="920.6" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">CURRENT:</text></g>
 <g class="fade" style="animation-delay:0.50s"><rect x="806.7" y="77" width="39.1" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="814.7" y="92.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">16d</text><text class="m " x="798.7" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">LONGEST STREAK:</text></g>
 <g class="fade" style="animation-delay:0.40s"><rect x="828.5" y="47" width="131.5" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="836.5" y="62.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">49 · 2026.10.29</text><text class="m " x="820.5" y="63.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">BEST DAY:</text></g>
 <g class="fade" style="animation-delay:0.30s"><rect x="707.2" y="47" width="31.4" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="715.2" y="62.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">35</text><text class="m " x="699.2" y="63.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">ACTIVE DAYS:</text></g>
@@ -419,6 +419,7 @@
 <circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="200.4" r="1.4" fill="var(--faint)"/>
 <rect class="fade" style="animation-delay:1.14s" x="951.0" y="214.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="252.8" r="1.4" fill="var(--faint)"/>
 <text class="m " x="40.0" y="310.0" font-size="10" fill="var(--muted)" letter-spacing="1">LESS</text>
 <circle cx="80" cy="306.5" r="1.4" fill="var(--faint)"/>
 <rect x="91.0" y="303.5" width="6" height="6" fill="var(--ink)"/>
