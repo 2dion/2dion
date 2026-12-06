@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" width="1000" height="318" fill="none" role="img" aria-label="Contribution telemetry — last 12 months"><style>svg{--ink:#0B0B0C;--muted:#6E6E73;--faint:#A1A1A6;--rule:#D6D6DA;--ghost:#E6E6EA;--accent:#5B4BFF;--onaccent:#FFFFFF;--paper:#FFFFFF;--bg1:#F6F6F4;--bg2:#E9EAEE}
-@font-face{font-family:G;src:url(data:font/woff2;base64,d09GMgABAAAAAAKoABAAAAAABNgAAAJPAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbfBwqBmA/U1RBVEQANBEICoF4ggcBNgIkAwwLCAAEIAV+ByAMBxvLAwCeBXbDdTNgyiB6lAvMD208/P9Ru+/937YsNBNQJ6ApDpfNNu5kAUaUaDtG1vj0dvn+nWO16SGyAiuxhXd3kkos1SUN8P98sAr/J2/x9oPtJjAa0cQGOlvfT7vA0xLLQv7AQo84AE2D/1v2DDIKfRmu7kKgHxB+h17rGvLIzsUHEjeROWmQUOHHWFzHZqVBwESqepKwhxLd0ryKdftSESEkLMaU981N20wpAPZr7SNfuHQ0OceA19on9hbWOAAI6t+1jl29sQctze39ydD9y2oDBNRT7gVgWb8QuiXGJdblY3xCDpGCy7vIFKKCUA0LiAnyBYqQoQoIkCgYVwTGVcuoqkCzoNEOAkK0kwQFdCJxAp4BUAEhlnVESTLDMKSSpkWarq4g8sQwos0UhYqrK58YSLp9oWk/UYqiRJulgwhp3ZbwEWFaHyx/f8zUr6i7d0KFTrals21yvqGLR66FRZ4H3VByeJPR1Eql5+8UeJuMDhzUN2jqio3tIWms/y2ufpVdcM+xdA+v0vEMqDd1SXFwds7qNI8vXyv3KjW2S3SwNY1LN3BxLNV2iyA216yCupXbuMb2s7TMtdTy5vkcDdFuhant1uKG/c90AAIleAfBHGG4pMm3gC0AfCVJWgH8rU7nI6z9ySnkPgM6JQgeuKzvCi5gA0SalwpntQvRKp2gOBArgb0Oh9iiCpEG6RUihX6DQJ7MAhWy+bJU0auhJVa8XCkiZfEXK1G8BDlcxYqRKFcqRzkipUgUzUu6VJHSsIH/JS1g+kb+LXNaAQA=) format('woff2')}
-@font-face{font-family:M;src:url(data:font/woff2;base64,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) format('woff2')}
-@font-face{font-family:K;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:G;src:url(data:font/woff2;base64,d09GMgABAAAAAALYABAAAAAABUQAAAJ9AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbgS4cKgZgP1NUQVREADwRCAqCIIIfATYCJAMQCwoABCAFfgcgDAcbIQQgjtEny/NExOUwU2bEFc///360fd67I4aJZxaNNlT1DBEqnjQlShONhOp1/s+vzfcRuzsgsXndoqhqMm3iFi0ydZN/VWBd+PecQWKBZnMJbVtiWcgLLNDJKQWi6a7s0y9FZSPifrchmAbE9jBpi0PaKQMzO2Df9Y6LALaCB2Nwxz8mAhgMJGWCNpMW5Q0LSrCFTiuOXSSia9pwq9uh2aSwxwldBxheAEQXTZdbHMRrCyu32cELenK+6hX6gRFGDtcO3pV6C/WnrRMAwnnA7BlzW1iFQ46Prc4tYvxHqwACdZ56iA2mRYxrWKJhi3Y/MCgOcfmHczskLMoCgSzND9BFy2oQ0NCxRBcsUXZgVInmsOMDH4fwsuHDsC2AyMA3HxQYR8dZ4CWgABHZcGQcy52zszOUfXrKKjk+hslHZ2dY6ckJPPx6bOcHHPcen546YCffTrBSZsZKaCLRjnUW24H2p2CpiJ2FHlzt+ccsbYOy5GK1TfVDE5XNrOK1tBKsTovSti6jSspPIhOXk2zV2pvWC4sk5Kc7VuH24saPgMIZctIjRdvSM0fO2qlQ3SzMyNQ0plozMHM20yZd1SDYSF89IFLJzDhd1sIL6V2Qkgqm7wOKK/cjomfDM0vH4sSxWl7PUnlq0dp3JDTs6Kdhv9YuNyTrmQCCntHTboGqnhy1/+PkcfA1hKMDwM+ZoUSQGr4rmfqKUQ2E+/v1iSDYNwFItqu4XjVwhcTOl5IDrByRkcDciJPIUhOaebSyLDBtHlhKVoFVZNvHWm3SIbP8BYoXxlsMR/6CBQoSx5w/P8HihTMWx1uYYL5sRArnLQIZmJv0FJrvw8+fopQDAAA=) format('woff2')}
+@font-face{font-family:M;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:K;src:url(data:font/woff2;base64,d09GMgABAAAAABD8AA0AAAAAJGwAABCpAAFPGgAAAAAAAAAAAAAAAAAAAAAAAAAAGjoblRYcilYGYACBLAqgVJpEATYCJAOBaAt2AAQgBQYHIBv9H6OirBJChuivD7gxRGpgv1BmG8dAjcnM1j5GZ6K8T99i2b0RYcHV/SOXclhxL1gw72SEJLM8///7he57//szASIFKAktoUIFLsvHSGqrqqpqfGtMjIidY9V+bz2z898n4AfkEpYoUYaNSFyEyqHRMTL6yp+QwMPz2/w/1OQ7Hn/j4ypctTpX2oiVpFGgWIX2jEuUYhQWFt459A+GOR6LalblssD/mvt3b96Gzg19wjKPLwsTKCCveeA+ydahBvZMgRLbjk/+gwMUwH9JEOa1s818c682V7yNs7FjEIpYArkZk38/af79az6N7pq/vRLQ/WHL6VhXDXUHyK5qQLZGTAJJMSHn9PyEtYN/Z0P/U+N2CFKC1BI7LV63iVuXIAUvJhXf/IP4/2+vAhsAtCDWRNrGyMSUmJkhczphMgmHSxBYp8fEd+75hQH8pze56QBPgJgRqI8fstMBFjQoTJvssRAW8RFChoChoecBBEEsrJgsRI8BAWeNaFyak37zojA/CguisDAKy6OwMhpr88iGGG2M1KY8stnIOlNsYsGInn30MDh609OPmLhmRWN2FFCigcxC9Ggg6xs09AJpLawKANGH8E949EAmhjr/zI958q9TXKaO7AP8OsAVwbDINE6mDO3n0V/fkFv40s5ei5cHlnweWaLRu1BjEzNwlklRH0QvFBAEkxCNoM6VCbHFKbAX2BkHnF6KWYUmKAO2LCaHrYCdOLU9eEFRSVJYSEIECYuJYlk5sF0BmGVQ7QtbwD83MiBgk110Udr5CWGYtcVwQaqJQ0jgspw0KiYuJS0nMelf6boZ/ca7H0CiFQ3ToxdbpKDL4toa2N4xqgP0QLMxPaQaKxi9FLMpOkQf4sFrIGchNMx/LwAOKEP0zXmGK43J9BMpfvOC+KpXzIJz/IG1pOBPO7Af9o3GpNH3pVlgV35Hnyvx6iv+d373q6DU3JSsFbu5HBypRCrjN6IoJ+NcFBhD1g8wsiA6MFPhO+br4RSpNF2YbR42ZsYXX1QV39WYEUQ9AHGipOlQaiuyNDXhIROK0QmmtSvBqehSFEHLHSEH79cii9m7IGeaifqZNHBsUGGJ3QGOuiiA1IClf1s3pbUr4VkxTLN1qNxZhHq5RiuxHKbChRGgwiWvRJTrqVvuF7xtZjShNUTk9tNGvQbcbz/GeTJVsuaa7c5TB7RCClVgLXjnWOTGit0b9CbvdgBt9jUMjXXNldMPEGWKMPU9KIgLCYscaOq5kTchJCkl+/QgQSa1YhpIVliwBPbKqCQV96O8lpgCUljIO2NC4RSlJmA4iaYtcAEMxJQUSeXoM58WVRIC7FaSAxtlZeRlvZUu++5Nau67q4S6fQZYgL1cu6g4uPhg1zz3q2aUddmXX7GqrOoKrkN1p741Drm8nZoJhVxC9B8AE+53QiD6HZ5UtbGN3CDaiGG0SecgrBgzQIbdekqHoSTZaAigtVLb6WOhdCCHpdVeeyuJYzrLVGTFISetFTpVnzsG6EMqZPpQdb2pA6ia7hVnlTH1Tox8gOWoOBgl4KhR1GlwmaBkMt5NSF9CY0Z+vZhegkFBnqg48CjkRPdLRHugYv+J5PmUSqEl2f7TRm9imgsDwv2nWV4VlGkaMu7ff3Sqop2ofqiaKoV0NXFHn6GmVDGdIYAEbG0NYYpg30wDIeyWmnaq6BcWyAi7ZJ1FSiOTNsM2YoNLmpTMu4tuG116/371rnjqR+ERK8ulwiq5Kqu9xutCPW/AB1q8U8+aBjvAaaPnqW8O+7OzPnSnfhwkdHDWHZ/6nDugAs464v46TB5kcFIMLEUpp6lzFn/GUk1dFghC1SyugFIhvWaxGHDDboUPArCerAd+JwCiRgTOGqBflhKHBeiryQ3vfAHoTZLJDLcYEXo1gdBwyAmEPpuQ0aCiRujR6VmcHKA7k+NcuCKETpxOBCL4OAA+8QFs8l4AGloDwKD6rGXibC4CI5N7CDYkpjkkMxFLKCZB2DfAZUQaYAvuRRcdJYeB+eK4APjZH63/I2npcQUmAE2+AqDys95+QgkFhyw5QrToWIFjXb0jwoWNazMMOCIGGvp4B4SYLl6UeovAgy2ZHL4DVAxsSTLkKTR2JGc2G6D/DVLaPBtCNGGsRKmyfyXyC8iv/ARy+KGGY0eP3H/f0rsIHAIcwKe4yLJmIJcAfBHuwPFvp+UL7fwckNunNcJo4s2lnKrCbjF7IpOSpsgMsYDVU3DMki3AWLYdjHdki2sEThC4dmDPsdotjHE6gjHLWbvtCX6blFM6gqBlekdn6z6aNXoB66Ol8wNI6bDik1jlrTi+DmuUO5hlopqGItudK4X3H9XyHI7mfidzF5cX2QfSD6L6MePBLks4Hew58OuT4/NvpJcPFIGVO/jzo6h++IF4+EWl8Q+OpZp4mr+yBYctSJS+dId8p5LznIqlr/NJ6OPYTS5lZS31QJ4TVzM3J9lPgvk4H1nZrlAz68kU5GTRjmPjBE7BglJbpNqXbS5joIzWyO9kw/mZ/oRSAfGOxO7Bgttl9ey3E7vmS+QKEVKWRdGAkrveMWfmGnTEcUhVapUS0RaORSpHGSVxmHxWjLOZ+1nxCZw66E7e/T2uhH7qs6SwnGpx9BCFnwxCgnDJXrF10IZsFXVB7uuoWUlaBIHPTM4s9zND2sWzch7kFi2u4ZrD9c8Id67tRQhZ36zn/dktRKrIZLEHbTeuCf9WBupGEOFalhUMW8jE7enhu1/U0OskF5ToJUdFC7QIoLNg+8BoW8LEPA/oteLCZoHFi1aHqJZJDR+xwOlHgTZXNrFcKDQrrcsgqz/05R7McukgrrDGuV9HKP4mnWWDB3+Mbp+CnxdJsltPtr258hE5EaDLCOVQ+FycpB3wYWMDbeZkd953QF4oV7jlxd3TTxoaACJBwJ9Jz8Lsqkc7SVdcrdhgAQ0Vb7+OHSIzqHBKLA9cfV2T3DssQB41iRMoM28faP/mRYKuPSWcPEuefW/U2fuvlevlXVG98wJRU4ecIlU+N+0oWiqMHzOBxWDDisqbycugrq3PBLiXCVhi4D/1J+PjhtIrK+RJC/AeKAGNpkzLSth7O64fr+5qKU7w8SkRezHjPtG3yXY7eGf6sESlQq87boAMuXLFsGcM7wqvEDU6KqkG82IGyL2zE6N1c+W9N75l1U8uHekNevQICcdkXW6Hvhtz63RACTDwtcsb1V2kh4+7PbYO3ZneNc1iFX46YuUvIgdYYuB05eRTaaf0+TFlQfeGOErd0+zObL4OkI7lXFE2V17iFaS7m+s8YdFkAseAKC3qXNuuaZ6Ok+89tFynDHr8KI63eGSi+Te3//o88aSXc+sgEzQKMPAo38TXgTAduHKA7Z8btxSxjxxglxUcoCX1pmsdHMKTt5CyCiR8S6sLnyNUnZ2KlK14Mu/ex479Z6/ohOcAGKxSGQZm8+BFEEwIxy2glINk/ILlZKUYjjyYjwOCHwL1FjQHz0llGW46loxP1gJqxefeIOuRiYpxTVhP1wyNVKBamSqimA801Xc/P+UCD0q5dK+gdyde92yor6NPJO7oVm1mqq+m/35m8imonn+Vv9Ej9MpGmyU7bR59xNcHFDK+sK0R3mwDdj6tDGNJ7GhRcoeAFA9WT1LuwppVA2s/arX5JYaptD7Fs/iKEYv8cQv/yOQ6Owar05nJ9XfzYRRsY8zVbNLY/jtWnV85/pgtFd+N3z2MSt0HMBiYpDwBMNhRgMGeAkE82NAgeW0Ow+a17QaDbl9SRO9QRB5XHTHlTdoHJK9mzDtmICBaOcB/VyrrIti/sUtLjlJDRkOW9FIB5d5z0T6cOxrGVtCTSjIL40uDCC46S2oWT+/Dbf/d+ejcYAN2R0gAZEfnDATGNiXuZZbQEyOF3p6F5LSZhEILHoMKLDGwehY+2c6l1DFGeFmY93fPnjzTJZEgutTJwZNIVKkG+jwnxAmxLFmy5yQ3hzwi5STEiePJukIwbPWwOv9vb1+RyVhdlzMRlqv4h63e705JtvWIqYsPGi0sDZioY8XFCuOs6Op/YjMUY3QuaLe6JMoz7dmT9/eyUBhT6rSL/Bm3axhgYFhFIDp4ljpFF7RKErwmiwrJOkl8PFvCIY/kcMmT0mQWGLV6Jir6rVIVAeNIXfHVVOiTwYuIyqR0NYTERpSRpo3PDS4o0ZLSrWThXtW8YFq4lBIkx4QBw9Ap7zzZf+J1M4PloXnytt3QPfwhZ+8yhxje5Qrul4G+vK+Xq4TRZY72LmK8Go4QFGmvUkQyWvepkTxPjTguni1JJGszssl7JdFsYK8GGFhNxAePvVMfv3BWq1bthqR5IWUkLygCYPuc1E5qE3TSTqpBvDWtKTqZUxu1io5bSxmIzYlvCA5Vld5QX8sqTo3xSXHclkI+MvzcYWtEjI2jawbJrdBfFQDZPs3V1PaYgsxeJmNMoFWryipkuUHFJA8oAmitHoqL/w4MFJseSurrjJIiU3u1RX+N4jpOc006eTwzkzxRk5GUIs/wnJjiPMfl6SmZ+dhVuIUhrawYm5zh3heL/ItdyTleajXYYJuSGhDhxlm702ejPdM3yqp7Va11jTw7mlV3MJQ3dr2d2KDDB+T4JeYKGH47KX7hxN4VsiX1jWkRrNrRYG76gHccz5IGg5Xuw0+5Mb6ubja2ym0kP4ETZXd4T5+8Dz2MfgpsIafBcqJx3Bp6T2peUgeTXqRn4b8rJ9nJw7XcNRSKBkfP7FfYbl5Xu4M8z2dx8NzlZD2hKgrnV61fcOzOprKuklxwuOXxENd/6lV+wJP/d3aGVB2vpvK1PRnqSuyqF/hjJif9LepFHE6DKMCi/WvFNAiSgHB0Chv9ajTx/SjgVb21iE1IKLPjunr5ZlQ6BlN2u5OKgwZBKffw5ZTKinNJOWOZobuapKOVfF8KTqtUg6mWh9GVQ+isUbQblS2zp0Y1uYRl+wSFFHa4Z3A7uTSBo0+Gj6dbWqFDcIBgGyUBRRpGZ1QM34yp4J/ipGgABxRWDWUvtozAC6O86gAT5Fbpn6dUg/gDq49OGR+f6TyzWr3a8G+HifDqI873lndlLTamvxO/TQ6WnoguGyJkaeexGopyuYOVzO9DBGfmQVZu+a3isjsiQYnxSUU9raORRm0CdEAPra+nRka2MhhNIIxCbWxhRgG7pybLlXIcXsMGerDJSv+2rGXLX1OOd3gyZrKZ2do57MbivNjwn2CY2Gsju+J2UdltEb/k/iQ0nqWJSq2nhQc31FOiIlqZ9uzCQikNTYxI8JB71iERa3uWWfestV62rscaTNxuX7jyRCcorlxQUg46YxKAp588XAdv3sxsbDyr4HlcIMe0QPMcAt26nOjTiYGwBwTGef0/pgHHFaBg31fWZr2ab6jKl4LGPMH6AfuX06H8gp7nQ0PL8ckagbq/z+PHqVD0ZoffIRQWAL8+R1UDRxZjFK5CvsN5CrDEgILlXyuwxv8P+bAchwB+L5fWAHxrJMB8Um98oZylOHMJ5RAHzs1ALahw3Y02ltgcPwRSp8UVbCDmEs64IWxU9nvixlNBMywUzjETSDG8UMekiMNOAqSCntHLicuA4yWGC3WnkWsR38E+55x+wMZtHMfit/dnjmM4U6XkocUfH0DDhDVeyhzJgjCqseBpFaS2CEKXcD6Auw75P45dYm1a63swbYMG3k8B92RB8NWtVkACAA==) format('woff2')}
 
 .g{font-family:G,K,sans-serif;font-weight:500}
 .m{font-family:M,K,monospace}
@@ -28,15 +28,15 @@
 }
 </style>
 <text class="m fade" x="40.0" y="18.0" font-size="11" fill="var(--muted)" letter-spacing="1">/ CONTRIBUTION TELEMETRY — LAST 12 MONTHS</text>
-<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.05 · DAILY</text>
+<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.06 · DAILY</text>
 <line class="draw" style="--len:920;animation-delay:0s" x1="40" y1="30" x2="960" y2="30" stroke="var(--rule)" stroke-width="1"/>
-<text class="g rise" x="36.0" y="112.0" font-size="92" fill="var(--ink)" letter-spacing="-4" style="animation-delay:0.1s">322</text>
-<text class="m fade" x="196.5" y="76.0" font-size="13" fill="var(--ink)" letter-spacing="0.5" style="animation-delay:0.3s">contributions</text>
-<text class="m fade" x="196.5" y="96.0" font-size="13" fill="var(--muted)" letter-spacing="0.5" style="animation-delay:0.35s">in the last year</text>
-<g class="fade" style="animation-delay:0.60s"><rect x="928.6" y="77" width="31.4" height="22" fill="none" stroke="var(--accent)" stroke-width="1"/><text class="m " x="936.6" y="92.3" font-size="12" fill="var(--accent)" letter-spacing="0.5">0d</text><text class="m " x="920.6" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">CURRENT:</text></g>
+<text class="g rise" x="36.0" y="112.0" font-size="92" fill="var(--ink)" letter-spacing="-4" style="animation-delay:0.1s">327</text>
+<text class="m fade" x="192.5" y="76.0" font-size="13" fill="var(--ink)" letter-spacing="0.5" style="animation-delay:0.3s">contributions</text>
+<text class="m fade" x="192.5" y="96.0" font-size="13" fill="var(--muted)" letter-spacing="0.5" style="animation-delay:0.35s">in the last year</text>
+<g class="fade" style="animation-delay:0.60s"><rect x="928.6" y="77" width="31.4" height="22" fill="none" stroke="var(--accent)" stroke-width="1"/><text class="m " x="936.6" y="92.3" font-size="12" fill="var(--accent)" letter-spacing="0.5">1d</text><text class="m " x="920.6" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">CURRENT:</text></g>
 <g class="fade" style="animation-delay:0.50s"><rect x="806.7" y="77" width="39.1" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="814.7" y="92.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">16d</text><text class="m " x="798.7" y="93.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">LONGEST STREAK:</text></g>
 <g class="fade" style="animation-delay:0.40s"><rect x="828.5" y="47" width="131.5" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="836.5" y="62.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">49 · 2026.10.29</text><text class="m " x="820.5" y="63.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">BEST DAY:</text></g>
-<g class="fade" style="animation-delay:0.30s"><rect x="707.2" y="47" width="31.4" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="715.2" y="62.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">35</text><text class="m " x="699.2" y="63.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">ACTIVE DAYS:</text></g>
+<g class="fade" style="animation-delay:0.30s"><rect x="707.2" y="47" width="31.4" height="22" fill="none" stroke="var(--ink)" stroke-width="1"/><text class="m " x="715.2" y="62.3" font-size="12" fill="var(--ink)" letter-spacing="0.5">36</text><text class="m " x="699.2" y="63.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="0.5">ACTIVE DAYS:</text></g>
 <circle class="fade" style="animation-delay:0.20s" cx="46.0" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.20s" cx="46.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.20s" cx="46.0" cy="182.9" r="1.4" fill="var(--faint)"/>
@@ -45,7 +45,6 @@
 <circle class="fade" style="animation-delay:0.20s" cx="46.0" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.20s" cx="46.0" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.22s" cx="63.5" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="59.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.218s">DEC</text>
 <circle class="fade" style="animation-delay:0.22s" cx="63.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.22s" cx="63.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.22s" cx="63.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -67,6 +66,7 @@
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="111.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.272s">2026</text>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -74,7 +74,6 @@
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.29s" cx="133.3" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="129.3" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.29000000000000004s">2026</text>
 <circle class="fade" style="animation-delay:0.29s" cx="133.3" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.29s" cx="133.3" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.29s" cx="133.3" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -96,6 +95,7 @@
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="181.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.344s">FEB</text>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -103,7 +103,6 @@
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.36s" cx="203.2" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="199.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.362s">FEB</text>
 <circle class="fade" style="animation-delay:0.36s" cx="203.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.36s" cx="203.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.36s" cx="203.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -125,6 +124,7 @@
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="251.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.416s">MAR</text>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -132,7 +132,6 @@
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.43s" cx="273.0" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="269.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.434s">MAR</text>
 <circle class="fade" style="animation-delay:0.43s" cx="273.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.43s" cx="273.0" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.43s" cx="273.0" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -161,6 +160,7 @@
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="338.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.506s">APR</text>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -168,19 +168,18 @@
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="356.3" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.524s">APR</text>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.52s" x="357.3" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.54s" x="374.8" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="165.5" r="1.4" fill="var(--faint)"/>
@@ -190,6 +189,7 @@
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="408.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.578s">MAY</text>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -197,7 +197,6 @@
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.60s" cx="430.2" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="426.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.596s">MAY</text>
 <circle class="fade" style="animation-delay:0.60s" cx="430.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.60s" cx="430.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.60s" cx="430.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -226,6 +225,7 @@
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="496.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.6679999999999999s">JUN</text>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -233,49 +233,48 @@
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="513.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.6859999999999999s">JUN</text>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="148.0" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.69s" x="514.5" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.69s" x="512.2" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.70s" x="530.7" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="182.9" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="200.4" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.70s" x="531.9" y="179.9" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.70s" x="531.9" y="197.4" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.70s" x="531.9" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.70s" x="529.7" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.72s" x="548.1" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="252.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.72s" x="549.4" y="145.0" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="165.5" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.72s" x="549.4" y="179.9" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="182.9" r="1.4" fill="var(--faint)"/>
 <rect class="fade" style="animation-delay:0.72s" x="549.4" y="197.4" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.72s" x="549.4" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="252.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.74s" x="566.8" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="565.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.74s">JUL</text>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="182.9" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.74s" x="566.8" y="197.4" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.74s" x="566.8" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="252.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.74s" x="566.8" y="249.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="583.3" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.758s">JUL</text>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.76s" x="584.3" y="214.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.76s" x="584.3" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:0.76s" x="584.3" y="249.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="200.4" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.78s" x="601.8" y="214.8" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.78s" x="601.8" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.78s" x="601.8" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="217.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="182.9" r="1.4" fill="var(--faint)"/>
@@ -284,6 +283,7 @@
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="635.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.812s">AUG</text>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -291,7 +291,6 @@
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.83s" cx="657.2" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="653.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.8300000000000001s">AUG</text>
 <circle class="fade" style="animation-delay:0.83s" cx="657.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.83s" cx="657.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.83s" cx="657.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -320,6 +319,7 @@
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="723.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.9019999999999999s">SEP</text>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -327,7 +327,6 @@
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.92s" cx="744.5" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="740.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.9199999999999999s">SEP</text>
 <circle class="fade" style="animation-delay:0.92s" cx="744.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.92s" cx="744.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.92s" cx="744.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -349,6 +348,7 @@
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="792.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.974s">OCT</text>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -356,70 +356,64 @@
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="810.3" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.992s">OCT</text>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="182.9" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.99s" x="811.3" y="179.9" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="165.5" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.01s" x="828.8" y="179.9" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="217.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.01s" x="825.8" y="176.9" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.01s" x="828.8" y="197.4" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.01s" x="827.5" y="213.6" width="8.5" height="8.5" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.03s" cx="849.2" cy="148.0" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.03s" cx="849.2" cy="165.5" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.01s" x="828.8" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="845.0" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="845.0" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.03s" x="843.2" y="176.9" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.03s" x="846.2" y="197.4" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="845.0" y="213.6" width="8.5" height="8.5" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:1.03s" cx="849.2" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.03s" x="844.0" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="843.2" y="211.8" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.03s" x="844.0" y="230.1" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.03s" x="846.2" y="249.8" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="862.4" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="862.4" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="860.7" y="176.9" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.05s" x="863.7" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<text class="m fade" x="862.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.046s">NOV</text>
+<rect class="fade" style="animation-delay:1.05s" x="860.7" y="159.5" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.05s" x="861.4" y="177.7" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.05s" x="861.4" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="860.7" y="211.8" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.05s" x="861.4" y="230.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="863.7" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.05s" x="861.4" y="212.6" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.05s" x="863.7" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.05s" x="861.4" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.06s" x="881.2" y="145.0" width="6" height="6" fill="var(--ink)"/>
-<text class="m fade" x="880.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.0639999999999998s">NOV</text>
-<rect class="fade" style="animation-delay:1.06s" x="878.2" y="159.5" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.06s" x="878.9" y="177.7" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.06s" x="878.9" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.06s" x="878.9" y="212.6" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.06s" x="881.2" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.06s" x="878.9" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.08s" x="898.6" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="165.5" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="182.9" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="200.4" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="217.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="252.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="148.0" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.10s" x="916.1" y="145.0" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="252.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.12s" x="933.5" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="217.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.12s" x="933.5" y="214.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="148.0" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="182.9" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="200.4" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.14s" x="951.0" y="214.8" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="252.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.14s" x="951.0" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<text class="m fade" x="950.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.136s">DEC</text>
 <text class="m " x="40.0" y="310.0" font-size="10" fill="var(--muted)" letter-spacing="1">LESS</text>
 <circle cx="80" cy="306.5" r="1.4" fill="var(--faint)"/>
 <rect x="91.0" y="303.5" width="6" height="6" fill="var(--ink)"/>
