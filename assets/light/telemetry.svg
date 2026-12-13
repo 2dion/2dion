@@ -28,7 +28,7 @@
 }
 </style>
 <text class="m fade" x="40.0" y="18.0" font-size="11" fill="var(--muted)" letter-spacing="1">/ CONTRIBUTION TELEMETRY — LAST 12 MONTHS</text>
-<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.12 · DAILY</text>
+<text class="m fade" x="960.0" y="18.0" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">SYNCED 2026.12.13 · DAILY</text>
 <line class="draw" style="--len:920;animation-delay:0s" x1="40" y1="30" x2="960" y2="30" stroke="var(--rule)" stroke-width="1"/>
 <text class="g rise" x="36.0" y="112.0" font-size="92" fill="var(--ink)" letter-spacing="-4" style="animation-delay:0.1s">343</text>
 <text class="m fade" x="203.0" y="76.0" font-size="13" fill="var(--ink)" letter-spacing="0.5" style="animation-delay:0.3s">contributions</text>
@@ -59,6 +59,7 @@
 <circle class="fade" style="animation-delay:0.24s" cx="80.9" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.24s" cx="80.9" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="94.4" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.254s">2026</text>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -66,7 +67,6 @@
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.25s" cx="98.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="111.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.272s">2026</text>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.27s" cx="115.8" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -88,6 +88,7 @@
 <circle class="fade" style="animation-delay:0.31s" cx="150.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.31s" cx="150.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="164.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.326s">FEB</text>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -95,7 +96,6 @@
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.33s" cx="168.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="181.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.344s">FEB</text>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.34s" cx="185.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -117,6 +117,7 @@
 <circle class="fade" style="animation-delay:0.38s" cx="220.6" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.38s" cx="220.6" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="234.1" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.398s">MAR</text>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -124,7 +125,6 @@
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.40s" cx="238.1" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="251.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.416s">MAR</text>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.42s" cx="255.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -153,6 +153,7 @@
 <circle class="fade" style="animation-delay:0.47s" cx="307.9" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.47s" cx="307.9" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="321.4" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.488s">APR</text>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -160,19 +161,18 @@
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.49s" cx="325.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="338.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.506s">APR</text>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.51s" x="339.8" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.51s" cx="342.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.52s" x="357.3" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.52s" cx="360.3" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="165.5" r="1.4" fill="var(--faint)"/>
@@ -182,6 +182,7 @@
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.54s" cx="377.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="391.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.56s">MAY</text>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -189,7 +190,6 @@
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.56s" cx="395.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="408.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.578s">MAY</text>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.58s" cx="412.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -218,6 +218,7 @@
 <circle class="fade" style="animation-delay:0.63s" cx="465.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.63s" cx="465.1" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="478.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.6499999999999999s">JUN</text>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -225,49 +226,48 @@
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.65s" cx="482.5" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="496.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.6679999999999999s">JUN</text>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.67s" cx="500.0" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="148.0" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.67s" x="497.0" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.67s" x="494.7" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.69s" x="513.2" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="182.9" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="200.4" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.69s" x="514.5" y="179.9" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.69s" x="514.5" y="197.4" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.69s" x="514.5" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.69s" x="512.2" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.70s" x="530.7" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.69s" cx="517.5" cy="252.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.70s" x="531.9" y="145.0" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="165.5" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.70s" x="531.9" y="179.9" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="182.9" r="1.4" fill="var(--faint)"/>
 <rect class="fade" style="animation-delay:0.70s" x="531.9" y="197.4" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.70s" x="531.9" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.70s" cx="534.9" cy="252.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.72s" x="549.4" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="548.4" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.722s">JUL</text>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="182.9" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.72s" x="549.4" y="197.4" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="217.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.72s" x="549.4" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="252.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.72s" cx="552.4" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.72s" x="549.4" y="249.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="565.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.74s">JUL</text>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.74s" cx="569.8" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.74s" x="566.8" y="214.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.74s" x="566.8" y="232.3" width="6" height="6" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:0.74s" x="566.8" y="249.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="200.4" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.76s" x="584.3" y="214.8" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.76s" x="584.3" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:0.76s" x="584.3" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="217.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:0.76s" cx="587.3" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="182.9" r="1.4" fill="var(--faint)"/>
@@ -276,6 +276,7 @@
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.78s" cx="604.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="618.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.794s">AUG</text>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -283,7 +284,6 @@
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.79s" cx="622.2" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="635.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.812s">AUG</text>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.81s" cx="639.7" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -312,6 +312,7 @@
 <circle class="fade" style="animation-delay:0.87s" cx="692.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.87s" cx="692.1" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="705.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.8839999999999999s">SEP</text>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -319,7 +320,6 @@
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.88s" cx="709.5" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="723.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.9019999999999999s">SEP</text>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.90s" cx="727.0" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -341,6 +341,7 @@
 <circle class="fade" style="animation-delay:0.94s" cx="761.9" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.94s" cx="761.9" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="148.0" r="1.4" fill="var(--faint)"/>
+<text class="m fade" x="775.4" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.956s">OCT</text>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="200.4" r="1.4" fill="var(--faint)"/>
@@ -348,78 +349,71 @@
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.96s" cx="779.4" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="148.0" r="1.4" fill="var(--faint)"/>
-<text class="m fade" x="792.8" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:0.974s">OCT</text>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="182.9" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.97s" x="793.8" y="179.9" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.97s" cx="796.8" cy="252.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="165.5" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:0.99s" x="811.3" y="179.9" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="217.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.99s" x="808.3" y="176.9" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:0.99s" x="811.3" y="197.4" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:0.99s" x="810.1" y="213.6" width="8.5" height="8.5" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:0.99s" cx="814.3" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="148.0" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="165.5" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:0.99s" x="811.3" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.01s" x="827.5" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.01s" x="827.5" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.01s" x="825.8" y="176.9" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.01s" x="828.8" y="197.4" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.01s" x="827.5" y="213.6" width="8.5" height="8.5" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:1.01s" cx="831.8" cy="235.3" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.01s" x="826.5" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.01s" x="825.8" y="211.8" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.01s" x="826.5" y="230.1" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.01s" x="828.8" y="249.8" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="845.0" y="143.8" width="8.5" height="8.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="845.0" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="843.2" y="176.9" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.03s" x="846.2" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<text class="m fade" x="845.2" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.028s">NOV</text>
+<rect class="fade" style="animation-delay:1.03s" x="843.2" y="159.5" width="12" height="12" fill="var(--accent)"/>
+<rect class="fade" style="animation-delay:1.03s" x="844.0" y="177.7" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.03s" x="844.0" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="843.2" y="211.8" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.03s" x="844.0" y="230.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.03s" x="846.2" y="249.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="844.0" y="212.6" width="10.5" height="10.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="846.2" y="232.3" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.03s" x="844.0" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
 <rect class="fade" style="animation-delay:1.05s" x="863.7" y="145.0" width="6" height="6" fill="var(--ink)"/>
-<text class="m fade" x="862.7" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.046s">NOV</text>
-<rect class="fade" style="animation-delay:1.05s" x="860.7" y="159.5" width="12" height="12" fill="var(--accent)"/>
-<rect class="fade" style="animation-delay:1.05s" x="861.4" y="177.7" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="861.4" y="195.1" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="861.4" y="212.6" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="863.7" y="232.3" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.05s" x="861.4" y="247.5" width="10.5" height="10.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.06s" x="881.2" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="165.5" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="182.9" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="200.4" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="217.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="235.3" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.05s" cx="866.7" cy="252.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.06s" cx="884.2" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="148.0" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.08s" x="898.6" y="145.0" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="200.4" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.08s" cx="901.6" cy="252.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.10s" x="916.1" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="148.0" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="165.5" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="182.9" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="200.4" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="217.8" r="1.4" fill="var(--faint)"/>
+<rect class="fade" style="animation-delay:1.10s" x="916.1" y="214.8" width="6" height="6" fill="var(--ink)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.10s" cx="919.1" cy="252.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="148.0" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="165.5" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="182.9" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="200.4" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.12s" x="933.5" y="214.8" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.12s" x="933.5" y="145.0" width="6" height="6" fill="var(--ink)"/>
+<text class="m fade" x="932.5" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.1179999999999999s">DEC</text>
+<rect class="fade" style="animation-delay:1.12s" x="932.3" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.12s" x="933.5" y="179.9" width="6" height="6" fill="var(--ink)"/>
+<rect class="fade" style="animation-delay:1.12s" x="933.5" y="197.4" width="6" height="6" fill="var(--ink)"/>
+<circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="217.8" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="235.3" r="1.4" fill="var(--faint)"/>
 <circle class="fade" style="animation-delay:1.12s" cx="936.5" cy="252.8" r="1.4" fill="var(--faint)"/>
-<rect class="fade" style="animation-delay:1.14s" x="951.0" y="145.0" width="6" height="6" fill="var(--ink)"/>
-<text class="m fade" x="950.0" y="282.2" font-size="10" fill="var(--muted)" letter-spacing="1" style="animation-delay:1.136s">DEC</text>
-<rect class="fade" style="animation-delay:1.14s" x="949.7" y="161.2" width="8.5" height="8.5" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.14s" x="951.0" y="179.9" width="6" height="6" fill="var(--ink)"/>
-<rect class="fade" style="animation-delay:1.14s" x="951.0" y="197.4" width="6" height="6" fill="var(--ink)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="217.8" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="235.3" r="1.4" fill="var(--faint)"/>
-<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="252.8" r="1.4" fill="var(--faint)"/>
+<circle class="fade" style="animation-delay:1.14s" cx="954.0" cy="148.0" r="1.4" fill="var(--faint)"/>
 <text class="m " x="40.0" y="310.0" font-size="10" fill="var(--muted)" letter-spacing="1">LESS</text>
 <circle cx="80" cy="306.5" r="1.4" fill="var(--faint)"/>
 <rect x="91.0" y="303.5" width="6" height="6" fill="var(--ink)"/>
